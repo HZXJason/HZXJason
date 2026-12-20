@@ -16,18 +16,12 @@ I build tools to study markets. I also trained a tiny storyteller. &nbsp; [中&#
 
 <p>
   <a href="https://github.com/HZXJason/CANSLIMAgent"><img align="left" src="./assets/alphalens.svg" width="48" alt="AlphaLens"></a>
-  <strong><a href="https://github.com/HZXJason/CANSLIMAgent">AlphaLens</a></strong> · Equity research &nbsp; <a href="https://github.com/HZXJason/CANSLIMAgent/tree/dev/ios">iOS</a><br>
-  Read the AI’s bull and bear cases, then check the sources.
+  <strong><a href="https://github.com/HZXJason/CANSLIMAgent">AlphaLens</a></strong> · AI stock screening &nbsp; <a href="https://github.com/HZXJason/CANSLIMAgent/tree/dev/ios">iOS</a><br>
+  I screen stocks with CANSLIM, then ask AI to weigh the upside and risks of each one.
 </p>
 
 <p>
   <a href="https://github.com/HZXJason/CS336-assignment1-note"><img align="left" src="./assets/cs336.svg" width="48" alt="CS336"></a>
-  <strong><a href="https://github.com/HZXJason/CS336-assignment1-note">CS336</a></strong> · Language modeling<br>
-  I trained a 100M-parameter Transformer on TinyStories.
+  <strong><a href="https://github.com/HZXJason/CS336-assignment1-note">CS336</a></strong> · Assignment 1<br>
+  I built a BPE tokenizer, a Transformer, and a training loop from scratch.
 </p>
-
-<details>
-  <summary>What’s that purple line on the screen?</summary>
-
-  I squeezed <a href="https://github.com/HZXJason/CS336-assignment1-note/blob/main/portfolio_artifacts/loss_curve_j5q3mjjd.svg">252 validation loss measurements</a> into 21 pixels. The lowest loss was 1.1676 at step 22,901.
-</details>
