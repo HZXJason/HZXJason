@@ -6,7 +6,7 @@
 </picture>
 </p>
 
-I build tools to study markets. I also trained a tiny storyteller. &nbsp; [中&#8288;文](./README.md)
+🥈 **Silver Medalist, 2022 ICPC Asia Nanjing Regional** · I study markets and build my own tools. &nbsp; [中&#8288;文](./README.md)
 
 <p>
   <a href="https://github.com/HZXJason/Locus"><img align="left" src="./assets/locus.svg" width="48" alt="Locus"></a>

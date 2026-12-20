@@ -6,7 +6,7 @@
 </picture>
 </p>
 
-我给自己写看盘和投研工具，也从零训练过一个讲故事的小模型。 &nbsp; [English](./README.en.md)
+🥈 **2022 ICPC 亚洲区域赛南京站银牌** · 喜欢研究市场，也喜欢自己造工具。 &nbsp; [English](./README.en.md)
 
 <p>
   <a href="https://github.com/HZXJason/Locus"><img align="left" src="./assets/locus.svg" width="48" alt="Locus"></a>
